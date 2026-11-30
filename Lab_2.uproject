@@ -1,0 +1,26 @@
+{
+	"FileVersion": 3,
+	"EngineAssociation": "5.8",
+	"Category": "",
+	"Description": "",
+	"Plugins": [
+		{
+			"Name": "ModelingToolsEditorMode",
+			"Enabled": true,
+			"TargetAllowList": [
+				"Editor"
+			]
+		},
+		{
+			"Name": "SpaceGrip",
+			"Enabled": true
+		}
+	],
+	"Modules": [
+		{
+			"Name": "Lab_2",
+			"Type": "Runtime",
+			"LoadingPhase": "Default"
+		}
+	]
+}

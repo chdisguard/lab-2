@@ -1,0 +1,13 @@
+{
+  "FileVersion": 3,
+  "Version": 1,
+  "FriendlyName": "Space Grip",
+  "EnabledByDefault": true,
+  "Modules": [
+    {
+      "Name": "SpaceGrip",
+      "Type": "Runtime",
+      "LoadingPhase": "Default"
+    }
+  ]
+}
