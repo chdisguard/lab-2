@@ -7,3 +7,4 @@
 *.VC.db
 *.pdb
 /Content/UI/GripHands/
+/Build/*/FileOpenOrder/
